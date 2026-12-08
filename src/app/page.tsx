@@ -20,9 +20,8 @@ export default function Home() {
         Hola, soy <span className="text-primary">{profile.name}</span>
       </h1>
 
-      <p className="mt-2 flex flex-wrap items-center gap-2 font-mono text-lg text-foreground sm:text-xl">
-        <TypeText text={profile.tagline} />
-        <BlinkingCursor />
+      <p className="mt-2 font-mono text-lg text-foreground sm:text-xl">
+        <TypeText text={profile.tagline} /> <BlinkingCursor />
       </p>
 
       <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted-foreground">{profile.bio}</p>

@@ -1,6 +1,13 @@
+import type { Metadata } from "next";
 import TerminalPanel from "@/app/components/TerminalPanel";
 import ProjectCard from "@/app/components/ProjectCard";
 import { projects } from "@/content/projects";
+
+export const metadata: Metadata = {
+  title: "Proyectos",
+  description: "Sistemas web y SaaS que he construido, como Terra, un mapa de ventas inmobiliarias en tiempo real.",
+  alternates: { canonical: "/projects" },
+};
 
 export default function Projects() {
   return (

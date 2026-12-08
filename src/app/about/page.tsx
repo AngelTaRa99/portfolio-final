@@ -1,8 +1,15 @@
+import type { Metadata } from "next";
 import TerminalPanel from "@/app/components/TerminalPanel";
 import PromptLine from "@/app/components/PromptLine";
 import TechChip from "@/app/components/TechChip";
 import { profile } from "@/content/profile";
 import { skills } from "@/content/skills";
+
+export const metadata: Metadata = {
+  title: "Sobre mí",
+  description: "Quién soy, cómo trabajo y las tecnologías con las que construyo sistemas web a la medida.",
+  alternates: { canonical: "/about" },
+};
 
 export default function About() {
   return (
