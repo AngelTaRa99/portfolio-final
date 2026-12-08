@@ -5,6 +5,8 @@ export interface Profile {
   role: string;
   location: string;
   available: boolean;
+  siteUrl: string;
+  description: string;
   email: string;
   bio: string;
   socials: {

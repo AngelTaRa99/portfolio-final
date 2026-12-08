@@ -1,6 +1,7 @@
 import { render, screen, act } from "@testing-library/react";
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
 import Home from "@/app/page";
+import { profile } from "@/content/profile";
 
 beforeEach(() => {
   vi.useFakeTimers();
@@ -19,8 +20,8 @@ describe("Home", () => {
     expect(screen.getByRole("link", { name: /Contacto/ })).toHaveAttribute("href", "/contact");
 
     act(() => {
-      vi.advanceTimersByTime(3000);
+      vi.advanceTimersByTime(5000);
     });
-    expect(screen.getByText(/La solución a tus problemas/)).toBeInTheDocument();
+    expect(screen.getByText(profile.tagline)).toBeInTheDocument();
   });
 });

@@ -7,6 +7,7 @@ import NavRail from "@/app/components/NavRail";
 import Footer from "@/app/components/Footer";
 import PageTransition from "@/app/components/PageTransition";
 import { profile } from "@/content/profile";
+import { Analytics } from "@vercel/analytics/next";
 
 const jetbrainsMono = JetBrains_Mono({
   variable: "--font-jetbrains-mono",
@@ -14,9 +15,32 @@ const jetbrainsMono = JetBrains_Mono({
   weight: ["400", "500", "600", "700"],
 });
 
+const title = `${profile.name} | ${profile.role}`;
+
 export const metadata: Metadata = {
-  title: "Angel T. Ramírez | Portfolio",
-  description: "Portafolio de Angel T. Ramírez — desarrollador de software.",
+  metadataBase: new URL(profile.siteUrl),
+  title: { default: title, template: `%s | ${profile.name}` },
+  description: profile.description,
+  keywords: [
+    "desarrollador de software",
+    "sistemas web a la medida",
+    "desarrollo SaaS",
+    "Next.js",
+    "React",
+    "México",
+    "automatización de procesos",
+  ],
+  authors: [{ name: profile.name, url: profile.siteUrl }],
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    locale: "es_MX",
+    url: "/",
+    siteName: profile.brand,
+    title,
+    description: profile.description,
+  },
+  twitter: { card: "summary_large_image", title, description: profile.description },
 };
 
 const themeScript = `(function(){try{var t=localStorage.getItem("theme");var d=t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches);if(d)document.documentElement.classList.add("dark")}catch(e){}})()`;
@@ -36,6 +60,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           </main>
         </div>
         <Footer />
+        <Analytics />
       </body>
     </html>
   );

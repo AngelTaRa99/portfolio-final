@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import type { ComponentType } from "react";
 import { Email, Github, Linkedin, ArrowUpRight } from "@deemlol/next-icons";
 import TerminalPanel from "@/app/components/TerminalPanel";
@@ -35,6 +36,12 @@ const channels: ContactChannel[] = [
     external: true,
   },
 ];
+
+export const metadata: Metadata = {
+  title: "Contacto",
+  description: "Cuéntame tu proyecto: escríbeme por correo, GitHub o LinkedIn.",
+  alternates: { canonical: "/contact" },
+};
 
 export default function Contact() {
   return (
