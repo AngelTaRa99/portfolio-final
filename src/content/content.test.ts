@@ -44,3 +44,11 @@ describe("skills", () => {
     }
   });
 });
+
+describe("contenido publicado", () => {
+  it("no publica marcadores TODO ni correos de ejemplo", () => {
+    const published = JSON.stringify({ profile, projects, experience, skills });
+    expect(published).not.toMatch(/TODO/);
+    expect(published).not.toMatch(/example\.(com|org|net)/);
+  });
+});

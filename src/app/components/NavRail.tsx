@@ -2,13 +2,12 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { House, User, Folder, Briefcase, Mail } from "@deemlol/next-icons";
+import { House, User, Folder, Mail } from "@deemlol/next-icons";
 
 const links = [
   { href: "/", icon: House, label: "Inicio" },
   { href: "/about", icon: User, label: "Sobre mí" },
   { href: "/projects", icon: Folder, label: "Proyectos" },
-  { href: "/experience", icon: Briefcase, label: "Experiencia" },
   { href: "/contact", icon: Mail, label: "Contacto" },
 ];
 

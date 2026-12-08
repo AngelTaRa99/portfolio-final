@@ -1,6 +1,5 @@
 import type { Profile } from "./types";
 
-// TODO(content): reemplaza estos valores con tu información real.
 export const profile: Profile = {
   name: "Angel T. Ramírez",
   brand: "IAmAngel.dev",
@@ -8,8 +7,8 @@ export const profile: Profile = {
   role: "Desarrollador de software",
   location: "México",
   available: true,
-  email: "angel@example.com",
-  bio: "TODO(content): escribe 2-3 frases sobre ti, tu enfoque y las tecnologías con las que trabajas.",
+  email: "contact@iamangel.dev",
+  bio: "Desarrollo productos web y SaaS a la medida para negocios, de la idea al sistema en producción. Trabajo con Next.js, React, TypeScript y PostgreSQL, y me enfoco en resolver problemas reales de operación, como el mapa de ventas en tiempo real que construí con Terra para una inmobiliaria.",
   socials: {
     github: "https://github.com/AngelTaRa99",
     linkedin: "https://linkedin.com/in/AngelTaRa99",

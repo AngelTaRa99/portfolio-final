@@ -23,7 +23,7 @@ describe("NavRail", () => {
     const active = screen.getByRole("link", { name: /proyectos/i });
     expect(active).toHaveAttribute("aria-current", "page");
     expect(screen.getByRole("link", { name: /inicio/i })).not.toHaveAttribute("aria-current");
-    expect(screen.getByRole("link", { name: /experiencia/i })).toHaveAttribute("href", "/experience");
+    expect(screen.queryByRole("link", { name: /experiencia/i })).not.toBeInTheDocument();
   });
 });
 
