@@ -10,18 +10,4 @@ export const projects: Project[] = [
     status: "live",
     url: "https://terra-eta-one.vercel.app/",
   },
-  {
-    id: "proyecto-2",
-    name: "Proyecto 2",
-    description: "TODO(content): describe tu segundo proyecto.",
-    tags: ["TODO(content)"],
-    status: "wip",
-  },
-  {
-    id: "proyecto-3",
-    name: "Proyecto 3",
-    description: "TODO(content): describe tu tercer proyecto.",
-    tags: ["TODO(content)"],
-    status: "wip",
-  },
 ];
